@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>TraceLoom — Location access audit</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="demo.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+    <rect width="36" height="36" rx="11" fill="#6245df"/>
+    <path d="M6 15L13 8L23 18L30 11M6 22L13 15L23 25L30 18M9 26L13 22L19 28" stroke="white" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M23 18L30 11" stroke="#63f2cc" stroke-width="3.2"/></svg>TraceLoom</div>
+  <div class="tools"><span class="offline"><i data-i="shield"></i> Local only</span>
+    <button id="guide" class="bare"><i data-i="help"></i>Model guide</button></div>
+</div></header>
+<main class="wrap">
+  <div class="intro">
+    <div><h1>Location access audit</h1>
+      <p id="source"></p>
+    </div>
+    <div class="tools">
+      <button id="reset" hidden>Reset demo</button>
+      <button id="export"><i data-i="download"></i>Export report</button>
+      <button id="import" class="primary"><i data-i="upload"></i>Import CSV</button>
+    </div>
+  </div>
+  <section class="overview" aria-label="Daily overview">
+    <div class="totals" id="totals"></div>
+    <div class="plot">
+      <div class="plothead"><h2>24-hour activity</h2><div class="legend"><span>Foreground</span><span>Background</span></div></div>
+      <div id="chart"></div>
+      <div class="axis"><span>00:00</span><span>04:00</span><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span><span>24:00</span></div>
+    </div>
+  </section>
+  <div class="columns">
+    <section class="card list">
+      <div class="sectionhead"><h2>App activity <span id="num"></span></h2>
+        <div class="filters"><button id="all" aria-pressed="true">All apps</button><button id="review" aria-pressed="false">Review</button></div>
+      </div>
+      <div class="grid labels"><span>Application</span><span>Activity · 24h</span><span>Accesses</span><span>Percentile</span><span></span></div>
+      <div id="rows"></div>
+    </section>
+    <section class="card detail" id="detail" aria-label="Selected app" aria-live="polite"></section>
+  </div>
+  <footer><span>TraceLoom · v1.0</span><span>Synthetic baseline · No GPS data required</span></footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="sectionhead"><h2 id="modalTitle"></h2><button class="bare" id="close" aria-label="Close"><i data-i="close"></i></button></div>
+  <div id="content"></div>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Never stage personal logs, downloads or private datasets.
+*.csv
+!examples/demo.csv
+*.json
+*.log
+*.env
+.env*
+private/
+node_modules/
+.DS_Store
+Thumbs.db

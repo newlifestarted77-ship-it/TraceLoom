@@ -1,0 +1,182 @@
+app,time,state
+Glow Torch,00:12,background
+Glow Torch,00:42,background
+Glow Torch,01:12,background
+Glow Torch,01:42,background
+Glow Torch,02:12,background
+Glow Torch,02:42,background
+Glow Torch,03:12,background
+Glow Torch,03:42,background
+Glow Torch,04:12,background
+Glow Torch,04:42,background
+Glow Torch,05:12,background
+Glow Torch,05:42,background
+Glow Torch,06:12,background
+Glow Torch,06:42,background
+Glow Torch,07:12,background
+Glow Torch,07:42,background
+Glow Torch,08:12,background
+Glow Torch,08:42,background
+Glow Torch,09:12,background
+Glow Torch,09:42,background
+Glow Torch,10:12,background
+Glow Torch,10:42,background
+Glow Torch,11:12,background
+Glow Torch,11:42,background
+Glow Torch,12:12,background
+Glow Torch,12:42,background
+Glow Torch,13:12,background
+Glow Torch,13:42,background
+Glow Torch,14:12,background
+Glow Torch,14:42,background
+Glow Torch,15:12,background
+Glow Torch,15:42,background
+Glow Torch,16:12,background
+Glow Torch,16:42,background
+Glow Torch,17:12,background
+Glow Torch,17:42,background
+Glow Torch,18:12,background
+Glow Torch,18:42,background
+Glow Torch,19:12,background
+Glow Torch,19:42,background
+Glow Torch,20:12,background
+Glow Torch,20:42,background
+Glow Torch,21:12,background
+Glow Torch,21:42,background
+Glow Torch,22:12,background
+Glow Torch,22:42,background
+Glow Torch,23:12,background
+Glow Torch,23:42,background
+Glow Torch,07:48,foreground
+Glow Torch,12:22,foreground
+Glow Torch,18:15,foreground
+Glow Torch,20:58,foreground
+Snap Notes,00:08,background
+Snap Notes,00:18,background
+Snap Notes,00:38,background
+Snap Notes,00:45,background
+Snap Notes,01:01,background
+Snap Notes,01:28,background
+Snap Notes,01:39,background
+Snap Notes,01:58,background
+Snap Notes,02:07,background
+Snap Notes,03:13,background
+Snap Notes,03:23,background
+Snap Notes,04:00,background
+Snap Notes,04:52,background
+Snap Notes,05:11,background
+Snap Notes,05:20,background
+Snap Notes,05:35,background
+Snap Notes,06:30,background
+Snap Notes,08:11,background
+Snap Notes,11:22,foreground
+Snap Notes,12:14,background
+Snap Notes,14:21,background
+Snap Notes,15:47,background
+Snap Notes,20:03,foreground
+Snap Notes,20:46,background
+Snap Notes,22:29,background
+Wayfinder,07:05,foreground
+Wayfinder,07:09,background
+Wayfinder,07:12,foreground
+Wayfinder,07:16,foreground
+Wayfinder,07:19,background
+Wayfinder,07:21,foreground
+Wayfinder,07:24,foreground
+Wayfinder,07:26,foreground
+Wayfinder,07:30,background
+Wayfinder,07:33,foreground
+Wayfinder,07:37,foreground
+Wayfinder,07:40,foreground
+Wayfinder,07:42,foreground
+Wayfinder,07:45,background
+Wayfinder,07:47,foreground
+Wayfinder,07:51,foreground
+Wayfinder,07:54,foreground
+Wayfinder,07:58,foreground
+Wayfinder,08:01,foreground
+Wayfinder,08:03,background
+Wayfinder,08:06,foreground
+Wayfinder,08:08,foreground
+Wayfinder,08:12,foreground
+Wayfinder,16:57,foreground
+Wayfinder,17:01,background
+Wayfinder,17:04,foreground
+Wayfinder,17:08,foreground
+Wayfinder,17:11,background
+Wayfinder,17:13,foreground
+Wayfinder,17:16,foreground
+Wayfinder,17:18,foreground
+Wayfinder,17:22,background
+Wayfinder,17:25,foreground
+Wayfinder,17:29,foreground
+Wayfinder,17:32,foreground
+Wayfinder,17:34,foreground
+Wayfinder,17:37,background
+Wayfinder,17:39,foreground
+Wayfinder,17:43,foreground
+Wayfinder,17:46,foreground
+Wayfinder,17:50,foreground
+Wayfinder,17:53,foreground
+Wayfinder,17:55,background
+Wayfinder,17:58,foreground
+Wayfinder,18:00,foreground
+Wayfinder,18:04,foreground
+Skycast,06:32,background
+Skycast,06:48,background
+Skycast,08:38,foreground
+Skycast,10:44,background
+Skycast,10:57,background
+Skycast,11:42,background
+Skycast,12:09,background
+Skycast,13:55,foreground
+Skycast,14:14,background
+Skycast,14:32,background
+Skycast,16:00,background
+Skycast,16:51,background
+Skycast,18:54,foreground
+Skycast,19:05,background
+Skycast,20:57,background
+Skycast,21:13,background
+Skycast,22:36,background
+Stride,07:25,foreground
+Stride,07:30,background
+Stride,07:37,foreground
+Stride,07:43,foreground
+Stride,07:44,background
+Stride,07:49,foreground
+Stride,07:56,foreground
+Stride,08:00,background
+Stride,08:06,foreground
+Stride,19:03,foreground
+Stride,19:05,background
+Stride,19:11,foreground
+Stride,19:18,foreground
+Stride,19:20,background
+Stride,19:29,foreground
+Stride,19:32,foreground
+Stride,19:38,background
+Cafe Radar,08:15,foreground
+Cafe Radar,08:46,foreground
+Cafe Radar,11:30,foreground
+Cafe Radar,11:45,foreground
+Cafe Radar,12:02,foreground
+Cafe Radar,14:18,background
+Cafe Radar,15:34,foreground
+Cafe Radar,17:30,foreground
+Cafe Radar,18:55,foreground
+Cafe Radar,19:16,foreground
+Cafe Radar,21:53,foreground
+Lens Kit,08:42,foreground
+Lens Kit,08:49,foreground
+Lens Kit,09:07,foreground
+Lens Kit,12:35,foreground
+Lens Kit,12:40,foreground
+Lens Kit,15:49,foreground
+Lens Kit,18:03,foreground
+Lens Kit,18:10,foreground
+Lens Kit,19:05,foreground
+Lens Kit,19:15,foreground
+Lens Kit,20:00,foreground
+Lens Kit,20:08,foreground
+Lens Kit,20:31,foreground
