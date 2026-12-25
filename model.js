@@ -89,6 +89,8 @@ const TraceLoom = (() => {
   }
 
   function parse(text) {
+    if (typeof text !== 'string' || text.length > 1000000 || new TextEncoder().encode(text).length > 1000000)
+      throw Error('Use a CSV up to 1 MB.');
     const lines = text.replace(/^\uFEFF/,'').trim().split(/\r?\n/);
     if (lines.shift() !== 'app,time,state') throw Error('Use only the header app,time,state. Extra columns are rejected.');
     if (!lines.length || lines.length > LIMIT) throw Error('Include 1 to 10,000 events from one day.');
@@ -109,7 +111,7 @@ const TraceLoom = (() => {
   }
 
   function report(rows) {
-    return {model:'TraceLoom 1.0 / synthetic reference', threshold:95,
+    return {model:'TraceLoom 1.1 / synthetic reference', threshold:95,
       note:'Unusual patterns warrant review. Scores are percentiles, not probabilities.',
       apps:rows.map((r,i) => ({id:i+1, accesses:r.count, background:r.background,
         overnight:r.night, percentile:r.score, review:r.flagged,

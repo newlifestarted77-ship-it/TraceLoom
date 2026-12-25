@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore a day of simulated mobile location access or analyze a CSV locally. Review unusual patterns and simulate foreground-only permissions.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>TraceLoom — Location access audit</title>
   <link rel="stylesheet" href="style.css">
@@ -20,6 +21,7 @@
     <button id="guide" class="bare"><i data-i="help"></i>Model guide</button></div>
 </div></header>
 <main class="wrap">
+  <noscript>Enable JavaScript to run the local analysis. No data is uploaded.</noscript>
   <div class="intro">
     <div><h1>Location access audit</h1>
       <p id="source"></p>
@@ -48,7 +50,7 @@
     </section>
     <section class="card detail" id="detail" aria-label="Selected app" aria-live="polite"></section>
   </div>
-  <footer><span>TraceLoom · v1.0</span><span>Synthetic baseline · No GPS data required</span></footer>
+  <footer><span>TraceLoom · v1.1</span><span>Synthetic baseline · No GPS data required</span></footer>
 </main>
 <dialog id="modal" aria-labelledby="modalTitle">
   <div class="sectionhead"><h2 id="modalTitle"></h2><button class="bare" id="close" aria-label="Close"><i data-i="close"></i></button></div>

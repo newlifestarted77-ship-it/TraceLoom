@@ -108,6 +108,7 @@ function detail() {
       <div class="pair"><span>Midnight to 6 am</span><strong>${r.night}</strong></div>
       <div class="pair"><span>Top factor</span><strong>${r.contributions[0].label}</strong></div>
     </div>
+    <button id="inspect" class="bare inspect">View access log ${icon('next',16)}</button>
     <div class="sim">
       <div class="pair"><strong id="switchName">Simulate foreground only</strong>
       <button class="switch" id="toggle" role="switch" aria-labelledby="switchName" aria-checked="false"></button></div>
@@ -115,6 +116,14 @@ function detail() {
     </div>
     <p class="note">${r.flagged?'Check whether the app needs location when closed. Review its permissions if the timing is unexpected.':'Consider what the app does and whether each access makes sense. A low score cannot prove an app is safe.'}</p>`;
   $('alias').textContent = r.app;
+  $('inspect').onclick = () => {
+    modal(r.app + ' · Original log', '<p id="logCount"></p><div class="log" tabindex="0" aria-label="Original events"><table><thead><tr><th>Local time</th><th>State</th></tr></thead><tbody id="logBody"></tbody></table></div>');
+    $('logCount').textContent = r.count + ' accesses · ' + r.background + ' in the background';
+    const two = n => String(n).padStart(2,'0');
+    $('logBody').innerHTML = r.events.map(e =>
+      `<tr><td>${two(Math.floor(e.minute/60))}:${two(e.minute%60)}</td><td>${e.bg?'Background':'Foreground'}</td></tr>`
+    ).join('');
+  };
   function update() {
     $('toggle').setAttribute('aria-checked',String(simulate));
     $('impact').innerHTML = simulate ?
@@ -143,16 +152,22 @@ $('import').onclick = ()=>{
     <pre>app,time,state
 App A,09:15,foreground
 App A,14:30,background</pre>
-    <a href="examples/demo.csv" download>Download example CSV</a>
+    <a id="example" download="demo.csv">Download example CSV</a>
     <input type="file" id="csv" accept=".csv,text/csv" aria-label="Select CSV">
+    <label for="pasted">Or paste CSV text</label>
+    <textarea id="pasted" rows="4" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" placeholder="app,time,state&#10;App A,09:15,foreground"></textarea>
     <p>Up to 1 MB, 60 apps and 10,000 events. No coordinates, identifiers or extra columns.</p>
     <p id="error" role="alert"></p><button class="primary" id="run">Analyze locally</button>`);
+  $('example').href='data:text/csv;charset=utf-8,'+encodeURIComponent(demoCSV);
   $('run').onclick = async ()=>{
     const file = $('csv').files[0], run = $('run');
+    const pasted = $('pasted').value;
     try {
-      if (!file || file.size>1000000) throw Error('Choose a CSV file up to 1 MB.');
+      if (file && pasted.trim()) throw Error('Use either a file or pasted text. Clear one to continue.');
+      if (!file && !pasted.trim()) throw Error('Choose a file or paste CSV text.');
+      if (file && file.size>1000000) throw Error('Choose a CSV file up to 1 MB.');
       run.disabled = true;
-      const data = await file.text();
+      const data = file ? await file.text() : pasted;
       if (!run.isConnected || !$('modal').open) return;
       load(TraceLoom.parse(data),false);
       $('modal').close();

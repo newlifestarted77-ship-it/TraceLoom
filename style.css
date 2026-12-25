@@ -99,6 +99,16 @@ dialog h3{font-size:15px;margin-bottom:5px}
 pre{background:#f4f5fb;padding:14px;border-radius:10px;overflow:auto;font-size:13px}
 input[type=file]{width:100%;padding:15px;border:1px dashed #a499e6;border-radius:8px;margin:14px 0;font-size:14px}
 [role=alert]{color:#ac3421}
+.inspect{color:var(--purple);padding:9px 0 0}
+.inspect:hover{text-decoration:underline;background:none}
+.log{max-height:50vh;overflow:auto;margin-top:15px}
+.log table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.log th,.log td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}
+.log th{position:sticky;top:0;background:var(--light)}
+#modalTitle{overflow-wrap:anywhere;min-width:0}
+#pasted{display:block;resize:vertical;width:100%;margin:6px 0 12px;border:1px solid #c9cad7;border-radius:8px;padding:10px;font:14px/1.5 Consolas,monospace;color:var(--ink)}
+#pasted:focus{outline:2px solid var(--purple)}
+#example{text-decoration:underline;cursor:pointer}
 a{color:var(--purple)}
 @media(max-width:1020px){
   .columns{grid-template-columns:minmax(0,1.5fr) minmax(310px,1fr);gap:14px}

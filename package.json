@@ -1,0 +1,14 @@
+{
+  "name": "traceloom",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Offline review of mobile location permission events",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "build": "node build.js",
+    "evaluate": "node evaluate.js",
+    "preview": "node preview.js"
+  }
+}
