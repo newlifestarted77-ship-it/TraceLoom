@@ -13,7 +13,7 @@ function build() {
   const html = read('index.html')
     .replace("style-src 'self'", 'style-src ' + hash(css))
     .replace("script-src 'self'", 'script-src ' + hash(js))
-    .replace('<link rel="stylesheet" href="style.css">', () => '<style>' + css + '</style>')
+    .replace(/<link rel="stylesheet" href="style\.css(?:\?[^"]*)?">/, () => '<style>' + css + '</style>')
     .replace(/\s*<script defer src="[^"]+"><\/script>/g, '')
     .replace('</body>', () => '<script>' + js + '</script>\n</body>');
   if (/<script [^>]*src=|<link rel="stylesheet"/.test(html)) throw Error('Unexpected external dependency');

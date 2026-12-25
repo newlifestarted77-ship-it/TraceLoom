@@ -22,12 +22,14 @@ test('local startup serves every asset, scripts parse and the sample matches', a
   assert.equal(index.status,200);
   const page = await index.text();
   const files = [...page.matchAll(/(?:src|href)="([^"]+)"/g)].map(m=>m[1]);
-  assert.deepEqual(files,['style.css','model.js','demo.js','app.js']);
+  const version = require('../package.json').version;
+  assert.deepEqual(files,['style.css','model.js','demo.js','app.js'].map(f=>f+'?v='+version));
   for (const file of files) {
+    const isScript = file.split('?')[0].endsWith('.js');
     const response = await fetch(url+'/'+file);
     assert.equal(response.status,200);
-    assert.match(response.headers.get('content-type'),file.endsWith('.js')?/javascript/:/css/);
-    if (file.endsWith('.js')) new Script(await response.text());
+    assert.match(response.headers.get('content-type'),isScript?/javascript/:/css/);
+    if (isScript) new Script(await response.text());
   }
   const sample = await fetch(url+'/examples/demo.csv');
   assert.equal((await sample.text()).replace(/\r\n/g,'\n'),demo);
